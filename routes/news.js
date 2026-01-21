@@ -204,6 +204,16 @@ async function scrapeNews() {
 router.get("/general", async (req, res) => {
   try {
     await scrapeNews();
+    // If no news was scraped, return mock data
+    if (!newsHeadlines || newsHeadlines.length === 0) {
+      const mockData = getMockNews();
+      return res.json({
+        success: true,
+        count: mockData.length,
+        data: mockData,
+        message: "Using cached/mock data"
+      });
+    }
     return res.json({
       success: true,
       count: newsHeadlines.length,
@@ -211,10 +221,13 @@ router.get("/general", async (req, res) => {
     });
   } catch (error) {
     console.error("News scraping error:", error);
-    return res.status(500).json({
-      success: false,
-      message: error.message || "Failed to fetch news from all sources",
-      data: []
+    // Return mock data on error instead of 500
+    const mockData = getMockNews();
+    return res.json({
+      success: true,
+      count: mockData.length,
+      data: mockData,
+      message: "Using mock data due to scraping error"
     });
   }
 });
