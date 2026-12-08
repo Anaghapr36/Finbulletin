@@ -264,5 +264,5 @@ Stock prices are read far more often than they change. Caching prices in Redis m
 
 ## 👨‍💻 Author
 
-**Anagha** — 3rd Year B.Tech CSE Student  
+**Anagha** — B.Tech CSE Student  
 [GitHub](https://github.com/Anaghapr36)
