@@ -11,7 +11,7 @@ function AuthShell({ title, subtitle, children, footer }) {
                                 <BarChart3 className="h-6 w-6" />
                             </div>
                             <div>
-                                <p className="text-xl font-black tracking-tight">Shawn's PaperTrade</p>
+                                <p className="text-xl font-black tracking-tight">Anagha's PaperTrade</p>
                                 <p className="text-sm font-medium text-teal-200">Practice desk</p>
                             </div>
                         </div>
@@ -58,7 +58,7 @@ function AuthShell({ title, subtitle, children, footer }) {
 
                         <div className="mb-8">
                             <p className="text-xs font-bold uppercase tracking-[0.2em] text-teal-700">
-                                Shawn's PaperTrade
+                                Anagha's PaperTrade
                             </p>
                             <h1 className="mt-2 text-3xl font-black tracking-tight text-slate-950">
                                 {title}

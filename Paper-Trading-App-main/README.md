@@ -2,7 +2,7 @@
 
 A full-stack paper trading platform that simulates real-world stock trading without financial risk. Built with Java Spring Boot and React, featuring real-time price updates, portfolio management, and comprehensive P&L tracking.
 
-LIVE WORKING DEMO : https://shawns-paper-trading.vercel.app
+LIVE WORKING DEMO : https://Anagha-paper-trading.vercel.app
 
 ---
 
@@ -121,7 +121,7 @@ Paper-Trading-App/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/Shawn022/Paper-Trading-App.git
+git clone https://github.com/Anaghapr36/Paper-Trading-App.git
 cd Paper-Trading-App
 ```
 
@@ -264,5 +264,5 @@ Stock prices are read far more often than they change. Caching prices in Redis m
 
 ## 👨‍💻 Author
 
-**Shawn** — 3rd Year B.Tech CSE Student  
-[GitHub](https://github.com/Shawn022)
+**Anagha** — 3rd Year B.Tech CSE Student  
+[GitHub](https://github.com/Anaghapr36)

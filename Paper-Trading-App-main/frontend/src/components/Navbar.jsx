@@ -60,7 +60,7 @@ function Navbar() {
 
                         <div className="min-w-0">
                             <p className="truncate text-base font-black tracking-tight text-slate-950">
-                                Shawn's PaperTrade
+                                Anagha's PaperTrade
                             </p>
                             <div className="flex items-center gap-1.5 text-xs font-medium text-teal-700">
                                 <ShieldCheck className="h-3.5 w-3.5" />
